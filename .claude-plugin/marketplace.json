@@ -1,0 +1,23 @@
+{
+  "name": "app-architect",
+  "owner": {
+    "name": "Devarsh"
+  },
+  "description": "App-architect: a full software team as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "app-architect",
+      "source": "./",
+      "description": "End-to-end application builder for any stack (Laravel, Node, Python, Next.js, Flutter, React Native). Interview to docs to phased plan to multi-agent build, review, and ship.",
+      "license": "MIT",
+      "keywords": [
+        "scaffolding",
+        "dashboard",
+        "saas",
+        "crud",
+        "design-system",
+        "orchestration"
+      ]
+    }
+  ]
+}
