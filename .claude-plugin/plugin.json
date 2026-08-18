@@ -2,6 +2,9 @@
   "name": "app-architect",
   "version": "1.0.0",
   "description": "End-to-end application builder for any stack. Interviews for every decision, writes the doc suite, generates a phased plan, then orchestrates a role team of agents to build, verify, and ship it.",
+  "author": {
+    "name": "Devarsh"
+  },
   "license": "MIT",
   "keywords": [
     "scaffolding",
